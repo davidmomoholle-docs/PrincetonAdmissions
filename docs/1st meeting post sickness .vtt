@@ -1,0 +1,358 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.820
+Michael Barros: With maybe the threshold based. See how many Roi's you get from the threshold base, and then you can already have
+
+2
+00:00:07.490 --> 00:00:15.519
+Michael Barros: one source of comparison which is comparing how many Rois you get between this cell post base or the threshold based.
+
+3
+00:00:15.810 --> 00:00:33.179
+Michael Barros: you could even find more, because, like there are segmentation tools with libraries, you can use them just for comparison, you see. And one thing that struck me when you were explaining is that you have really good insights about how everything works.
+
+4
+00:00:33.630 --> 00:00:39.019
+Michael Barros: One thing you might need to think now is how to show this in the dissertation.
+
+5
+00:00:39.020 --> 00:00:39.570
+dm24662@essex.ac.uk: -
+
+6
+00:00:39.570 --> 00:00:41.860
+Michael Barros: Is there a way that you can
+
+7
+00:00:42.600 --> 00:00:54.609
+Michael Barros: quantify like or show like pictures of the process, especially with the brush size and its impact on segmentation. Everything you're documenting like this
+
+8
+00:00:54.830 --> 00:00:57.620
+Michael Barros: adds to the obviously the dissertation
+
+9
+00:00:57.680 --> 00:01:01.919
+Michael Barros: as some sort of contribution, because you're figuring out ways how this works.
+
+10
+00:01:03.640 --> 00:01:07.779
+Michael Barros: But no. So apart from that, yeah, you have to bring this to code. And
+
+11
+00:01:07.960 --> 00:01:09.899
+Michael Barros: let's say, create a
+
+12
+00:01:09.980 --> 00:01:18.530
+Michael Barros: environment where you can test all the images, and give like a precise characterization of the cell poles with the images that
+
+13
+00:01:19.180 --> 00:01:24.090
+Michael Barros: Philip provided. Do you reckon? Do you need more images or.
+
+14
+00:01:25.626 --> 00:01:33.939
+dm24662@essex.ac.uk: I think if I I mean for the ones I have the one, I just broken them into different parts, and maybe I will use those ones as
+
+15
+00:01:35.680 --> 00:01:41.660
+dm24662@essex.ac.uk: but it would. It would make sense if there are more images I'm happy to take on those especially.
+
+16
+00:01:41.670 --> 00:01:52.850
+dm24662@essex.ac.uk: because obviously, at the moment. I'm cutting the images into different portions. And I'm using that. But typically you would have a single image, isn't it? And that would be what needs to be processed.
+
+17
+00:01:53.160 --> 00:02:00.589
+Michael Barros: Yeah, but in your software, like, when you create, you can also cut the images from there. You know.
+
+18
+00:02:00.590 --> 00:02:01.200
+dm24662@essex.ac.uk: Okay.
+
+19
+00:02:01.390 --> 00:02:07.929
+Michael Barros: You don't necessarily need to like have the whole image for the feed. The segmentation process, you know.
+
+20
+00:02:08.720 --> 00:02:10.849
+Michael Barros: That's completely fine. What you're doing.
+
+21
+00:02:11.180 --> 00:02:14.880
+Michael Barros: Yeah. But I think a bit more images could be nice.
+
+22
+00:02:17.180 --> 00:02:19.519
+Michael Barros: One thing also, you mentioned that
+
+23
+00:02:20.010 --> 00:02:26.380
+Michael Barros: with cell poles, we might be able to quantify the regions of interest as well.
+
+24
+00:02:27.360 --> 00:02:28.760
+Michael Barros: So like.
+
+25
+00:02:28.950 --> 00:02:34.410
+Michael Barros: maybe we can do a bit of research on to how to use the best for for the results.
+
+26
+00:02:35.460 --> 00:02:37.160
+Michael Barros: Like what I'm saying is like.
+
+27
+00:02:37.270 --> 00:02:39.219
+dm24662@essex.ac.uk: When you have, like all these.
+
+28
+00:02:39.700 --> 00:02:48.080
+Michael Barros: Segmented images, we will be able to access diameters, information, volumetric information, maybe, of this
+
+29
+00:02:48.190 --> 00:02:55.869
+Michael Barros: stomata. So how to translate that into like nice statistics of this stomata distribution
+
+30
+00:02:56.600 --> 00:03:00.719
+Michael Barros: in a in a leaf, because, like we, you also be able to show how
+
+31
+00:03:01.000 --> 00:03:09.140
+Michael Barros: cell poles can be used by biologists and whatnot to extract the statistical information of the matter in a in a plant.
+
+32
+00:03:09.350 --> 00:03:11.949
+dm24662@essex.ac.uk: I've I've got that as part of my
+
+33
+00:03:12.419 --> 00:03:23.399
+dm24662@essex.ac.uk: list of items have to talk about so storm matter, density, calculation, the the distribution of the adduct cl versus the abaccl surfaces.
+
+34
+00:03:23.800 --> 00:03:27.450
+dm24662@essex.ac.uk: and just the correlation between the the plant physiology, as well.
+
+35
+00:03:28.440 --> 00:03:37.800
+Michael Barros: Awesome. Yeah, that's all. Like, I think you're really on track, especially with the 2 week extension.
+
+36
+00:03:38.970 --> 00:03:41.800
+Michael Barros: But yeah, let's not.
+
+37
+00:03:42.360 --> 00:03:47.508
+Michael Barros: So. I'm I'm happy. That's that's what I'm saying. I mean, the progress seems fine. And
+
+38
+00:03:48.250 --> 00:03:53.010
+Michael Barros: you're doing a really good job and keep up the momentum. And yeah, let's
+
+39
+00:03:53.320 --> 00:03:56.000
+Michael Barros: make sure that we meet next week, right? Even if.
+
+40
+00:03:56.000 --> 00:04:01.200
+dm24662@essex.ac.uk: Yeah, yeah, yeah. Yeah. If if you let me know after this meeting, when you're free next.
+
+41
+00:04:01.200 --> 00:04:04.070
+Michael Barros: Actually, let's let's do it right now, because honestly.
+
+42
+00:04:04.070 --> 00:04:08.550
+dm24662@essex.ac.uk: I can put that into into the plan. Yeah.
+
+43
+00:04:09.260 --> 00:04:12.510
+Michael Barros: Yeah, typically, like the monitors are the best for me to be honest.
+
+44
+00:04:12.510 --> 00:04:14.029
+dm24662@essex.ac.uk: So in the mornings. Is it.
+
+45
+00:04:14.030 --> 00:04:15.579
+Michael Barros: No sorry the Mondays.
+
+46
+00:04:15.580 --> 00:04:20.360
+dm24662@essex.ac.uk: Mondays. Oh, Gotcha, okay? So Mondays, okay. So if we say.
+
+47
+00:04:22.560 --> 00:04:24.720
+dm24662@essex.ac.uk: I mean, if this I'm just checking.
+
+48
+00:04:25.940 --> 00:04:29.549
+Michael Barros: Because, like, if Philippe is available at, he said, 2 right.
+
+49
+00:04:29.550 --> 00:04:34.770
+dm24662@essex.ac.uk: Yeah, yeah, if we if this time works for Monday that we, let's do that, then Monday.
+
+50
+00:04:35.270 --> 00:04:37.909
+Michael Barros: Perfect cause we can do. Monday.
+
+51
+00:04:37.910 --> 00:04:44.429
+dm24662@essex.ac.uk: Maybe if if it's free to 2, if then you can be free too, then we can do like 2 to 3, or something.
+
+52
+00:04:44.800 --> 00:04:52.624
+Michael Barros: Yeah, no, no, let's do 2 to 3, because, like, yeah, he can join next time. And
+
+53
+00:04:54.010 --> 00:04:58.760
+Michael Barros: it's because, like, with the delayed reply from him. Somebody took that slot.
+
+54
+00:04:59.787 --> 00:05:00.890
+dm24662@essex.ac.uk: Right? Yeah, yeah.
+
+55
+00:05:01.540 --> 00:05:06.309
+Michael Barros: Happens. But no, I'm glad that we're able to meet at least today.
+
+56
+00:05:06.640 --> 00:05:07.540
+dm24662@essex.ac.uk: Yeah. Yeah.
+
+57
+00:05:11.640 --> 00:05:19.529
+dm24662@essex.ac.uk: So just thinking about what you've just said now, so the next step then would be.
+
+58
+00:05:23.830 --> 00:05:31.519
+Michael Barros: So first, st I would do what what you also said. So get the process in code, step by step.
+
+59
+00:05:33.210 --> 00:05:38.909
+Michael Barros: Once you accomplish that you, you develop the evaluation of the technique.
+
+60
+00:05:40.070 --> 00:05:44.800
+Michael Barros: One is just measuring the number of rois per
+
+61
+00:05:44.880 --> 00:05:48.009
+Michael Barros: end of each segmentation you have.
+
+62
+00:05:49.420 --> 00:05:56.310
+Michael Barros: And then, once you've done that, I would straightaway jump to get another segmentation
+
+63
+00:05:57.100 --> 00:06:01.250
+Michael Barros: tool, evaluating the same imaging and then start comparing the 2.
+
+64
+00:06:01.250 --> 00:06:08.409
+dm24662@essex.ac.uk: Awesome, awesome, makes sense fabulous. And then after that we can then progress into
+
+65
+00:06:08.720 --> 00:06:15.629
+dm24662@essex.ac.uk: building, fleshing that out into being able to then count numbers don't matter. Blah blah sort of stuff.
+
+66
+00:06:16.300 --> 00:06:17.000
+Michael Barros: Yes.
+
+67
+00:06:18.100 --> 00:06:21.669
+dm24662@essex.ac.uk: Awesome. I think, that makes sense happy to run with that.
+
+68
+00:06:23.200 --> 00:06:23.840
+Michael Barros: Nice.
+
+69
+00:06:26.260 --> 00:06:28.709
+dm24662@essex.ac.uk: Fabulous. Thank you very much for your time.
+
+70
+00:06:29.200 --> 00:06:29.950
+Michael Barros: Hello, David!
+
+71
+00:06:29.950 --> 00:06:33.069
+dm24662@essex.ac.uk: Out of out of your very busy schedule.
+
+72
+00:06:34.210 --> 00:06:44.960
+Michael Barros: Nice and sweet. Sounds good. Keep it up like I'm I'm happy now. You seem to be on track again, so just don't stop, and then I'm sure.
+
+73
+00:06:45.250 --> 00:06:46.799
+dm24662@essex.ac.uk: The pain is is.
+
+74
+00:06:46.800 --> 00:06:47.410
+Michael Barros: Oh yes!
+
+75
+00:06:47.410 --> 00:06:49.370
+dm24662@essex.ac.uk: Is like, not point
+
+76
+00:06:49.570 --> 00:06:58.300
+dm24662@essex.ac.uk: no point. No, it's about 1% out of 99%. So still, tiny, tiny little bit there. But the 1% is, you know.
+
+77
+00:06:58.400 --> 00:07:03.120
+dm24662@essex.ac.uk: I've been told it'll take 6 weeks. I'm on the 6 week margin now. So hopefully.
+
+78
+00:07:03.940 --> 00:07:09.699
+dm24662@essex.ac.uk: it's fully fully in about a week's time. I'm not going to be filling it anymore. So.
+
+79
+00:07:10.700 --> 00:07:11.210
+Michael Barros: Out here.
+
+80
+00:07:11.210 --> 00:07:14.159
+dm24662@essex.ac.uk: I'm doing all the things I'm being asked to do. So.
+
+81
+00:07:16.538 --> 00:07:18.130
+Michael Barros: No glad to hear.
+
+82
+00:07:18.130 --> 00:07:18.770
+dm24662@essex.ac.uk: Yeah.
+
+83
+00:07:18.770 --> 00:07:21.959
+Michael Barros: It's working out. And yeah, fantastic.
+
+84
+00:07:21.960 --> 00:07:22.600
+dm24662@essex.ac.uk: Thank you.
+
+85
+00:07:23.530 --> 00:07:24.819
+Michael Barros: No good stuff, and.
+
+86
+00:07:24.920 --> 00:07:26.750
+dm24662@essex.ac.uk: Cheers, Michael, talk to you later.
+
+87
+00:07:26.750 --> 00:07:28.150
+Michael Barros: Talk to you later. Take care!
+
+88
+00:07:28.330 --> 00:07:29.210
+dm24662@essex.ac.uk: Bye, now bye.
+
+89
+00:07:29.210 --> 00:07:29.720
+Michael Barros: Bye.
+

@@ -1,0 +1,45 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Image {
+  id          String      @id @default(cuid())
+  filename    String
+  path        String
+  uploadedAt  DateTime    @default(now())
+  width       Int
+  height      Int
+  metadata    Json?
+  analyses    Analysis[]
+}
+
+model Analysis {
+  id          String    @id @default(cuid())
+  imageId     String
+  modelType   String    // "cellpose", "threshold", etc.
+  count       Int
+  confidence  Float
+  regions     Json      // Array of ROIs
+  metadata    Json?
+  createdAt   DateTime  @default(now())
+  image       Image     @relation(fields: [imageId], references: [id])
+
+  @@index([imageId])
+}
+
+model GroundTruth {
+  id          String    @id @default(cuid())
+  imageId     String
+  regions     Json      // Array of ROIs
+  annotatedBy String
+  createdAt   DateTime  @default(now())
+  metadata    Json?
+} 

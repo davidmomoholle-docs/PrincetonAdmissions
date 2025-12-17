@@ -1,0 +1,482 @@
+WEBVTT
+
+1
+00:00:00.850 --> 00:00:09.200
+Philippe Laissue: Then you'd you'd think, having said that you do get the image distortions which then mess it up again and
+
+2
+00:00:09.880 --> 00:00:10.910
+Philippe Laissue: intern.
+
+3
+00:00:11.550 --> 00:00:12.950
+dm24662@essex.ac.uk: Yeah, I mean.
+
+4
+00:00:13.690 --> 00:00:17.680
+Michael Barros: I mean. But do we need to really get the shape precise because.
+
+5
+00:00:17.680 --> 00:00:18.050
+dm24662@essex.ac.uk: Yeah.
+
+6
+00:00:18.050 --> 00:00:18.559
+Michael Barros: Is that true.
+
+7
+00:00:19.430 --> 00:00:22.040
+Philippe Laissue: To identify them.
+
+8
+00:00:23.750 --> 00:00:26.240
+dm24662@essex.ac.uk: Yeah, I mean, I can look at the way
+
+9
+00:00:31.970 --> 00:00:39.990
+dm24662@essex.ac.uk: because the the process is basically loading the images, pre-processing it.
+
+10
+00:00:43.510 --> 00:00:51.359
+dm24662@essex.ac.uk: in terms of the threshold. So I think I'm happy in terms of well, maybe my need a little tricky with the threshold playing around with numbers there!
+
+11
+00:00:53.360 --> 00:00:55.119
+dm24662@essex.ac.uk: There are
+
+12
+00:00:59.130 --> 00:01:03.769
+dm24662@essex.ac.uk: the all the characteristics I'm still in explore potentially exploring.
+
+13
+00:01:04.290 --> 00:01:07.650
+dm24662@essex.ac.uk: But I wanted to just make sure I get this first.st
+
+14
+00:01:07.740 --> 00:01:12.079
+dm24662@essex.ac.uk: Get the you know. Get the the structure
+
+15
+00:01:12.600 --> 00:01:16.259
+dm24662@essex.ac.uk: play around with the the diameter.
+
+16
+00:01:18.190 --> 00:01:18.790
+Philippe Laissue: Resides.
+
+17
+00:01:18.790 --> 00:01:21.678
+dm24662@essex.ac.uk: At least be able to identify.
+
+18
+00:01:22.340 --> 00:01:25.720
+dm24662@essex.ac.uk: the segmentation in a way that makes sense.
+
+19
+00:01:25.720 --> 00:01:27.590
+dm24662@essex.ac.uk: It's good. It looks cool. Yeah.
+
+20
+00:01:27.590 --> 00:01:31.980
+dm24662@essex.ac.uk: we've got like the the channel, the optimal channels. I've got the like. The
+
+21
+00:01:32.020 --> 00:01:38.790
+dm24662@essex.ac.uk: you've got. The Channel bracket opens at 0, 0 1 0 0 0 representing the gray. And then the other means none.
+
+22
+00:01:39.946 --> 00:01:48.650
+dm24662@essex.ac.uk: Optimal. The flow threshold was 0 point 4, and the cell threshold as well.
+
+23
+00:01:50.039 --> 00:01:55.140
+dm24662@essex.ac.uk: I've got, I've you know, added 0 point 5.
+
+24
+00:01:56.150 --> 00:01:59.350
+dm24662@essex.ac.uk: So what I'm trying to do is probably
+
+25
+00:02:00.080 --> 00:02:06.929
+dm24662@essex.ac.uk: use. Excuse me, different methodology to achieve the same thing. Apart from cell posts
+
+26
+00:02:07.280 --> 00:02:14.120
+dm24662@essex.ac.uk: to see what that looks like. If it's different, and what what is the performance of precision?
+
+27
+00:02:14.640 --> 00:02:22.923
+dm24662@essex.ac.uk: Hope to get that done this week? And then I want to proceed to doing the actual
+
+28
+00:02:25.530 --> 00:02:26.460
+dm24662@essex.ac.uk: sort of
+
+29
+00:02:27.430 --> 00:02:37.509
+dm24662@essex.ac.uk: using cell salesforce to to do the prediction. And what I want to do then, is to to incorporate the counting of the storm matter region. So I wanted to actually say.
+
+30
+00:02:38.760 --> 00:02:44.450
+dm24662@essex.ac.uk: this is the one identifier, and this is the count. This is how many stomata are in this image.
+
+31
+00:02:44.810 --> 00:02:45.480
+Philippe Laissue: Yeah.
+
+32
+00:02:46.509 --> 00:02:49.289
+dm24662@essex.ac.uk: So plan is to get that done this week.
+
+33
+00:02:50.810 --> 00:02:54.590
+dm24662@essex.ac.uk: So that by next week at least I can have some something to compare
+
+34
+00:02:54.820 --> 00:02:58.500
+dm24662@essex.ac.uk: this current one with and then start wrapping up with
+
+35
+00:02:59.100 --> 00:03:09.000
+dm24662@essex.ac.uk: what I wanted to do, which I may not be able to do is incorporate a front end element to this. Where you send the image you get in the back. You you know the
+
+36
+00:03:09.080 --> 00:03:19.129
+dm24662@essex.ac.uk: annotated images and results as a way to, so that anyone, because I think that this it's great to have it in such a way that it's a prototype if you like, and then
+
+37
+00:03:19.460 --> 00:03:27.509
+dm24662@essex.ac.uk: perhaps someone else is working. This can improve on it and make it such. Make it even better given that they now have.
+
+38
+00:03:27.530 --> 00:03:32.159
+dm24662@essex.ac.uk: It's, you know, it's a considerable amount of work that's gone into it, at least
+
+39
+00:03:32.200 --> 00:03:34.610
+dm24662@essex.ac.uk: what we if we can achieve a
+
+40
+00:03:35.490 --> 00:03:40.100
+dm24662@essex.ac.uk: 85 to 85% probability of of precision.
+
+41
+00:03:40.435 --> 00:03:46.230
+dm24662@essex.ac.uk: to to be able to count the number of still matter with level of the image. I think that's a great.
+
+42
+00:03:46.720 --> 00:03:47.840
+dm24662@essex.ac.uk: great achievement.
+
+43
+00:03:48.290 --> 00:03:54.320
+Michael Barros: Not sure, David. I mean you're saying that you're using cell poles to compete with cell poles, I mean. No, no.
+
+44
+00:03:54.320 --> 00:03:56.870
+dm24662@essex.ac.uk: No cell post. Sorry. Say that again.
+
+45
+00:03:57.380 --> 00:04:05.219
+Michael Barros: No, no, like, I think it's more beneficial for you to think about the marks. Your marks, your dissertation marks.
+
+46
+00:04:05.220 --> 00:04:09.260
+Michael Barros: Okay, and typically front end stuff doesn't lead you to.
+
+47
+00:04:09.320 --> 00:04:12.909
+Michael Barros: you know, doesn't contribute a lot to, you know.
+
+48
+00:04:12.910 --> 00:04:15.979
+dm24662@essex.ac.uk: Okay, yeah, yeah. I think I think you mentioned that before. Yes.
+
+49
+00:04:15.980 --> 00:04:22.020
+Michael Barros: Yeah, you should really concentrate on the image processing the AI, because that's a little bit
+
+50
+00:04:22.029 --> 00:04:37.320
+Michael Barros: more technical, like more recent novel. If you can show more, better results based on optimization of the process that you are develop. It certainly will lead you to better marks than just, you know. Focus on your.
+
+51
+00:04:37.320 --> 00:04:44.439
+dm24662@essex.ac.uk: Yeah, I think I'll I'll focus on that then, rather than so, yes, very limited time.
+
+52
+00:04:44.620 --> 00:04:48.060
+Philippe Laissue: What what I what I can do is
+
+53
+00:04:49.990 --> 00:04:59.409
+Philippe Laissue: I can make available images where the ground truth has been identified. Manually.
+
+54
+00:04:59.650 --> 00:05:08.809
+Philippe Laissue: Now they're not nicely filled in the way you did with with the white brush
+
+55
+00:05:09.250 --> 00:05:16.189
+Philippe Laissue: where you covered the whole stomato. They are just one small round circle
+
+56
+00:05:16.210 --> 00:05:23.380
+Philippe Laissue: that identifies the location of this demata. But you could identify. You could compare numbers.
+
+57
+00:05:25.170 --> 00:05:29.264
+dm24662@essex.ac.uk: Yeah, I think we can. We can. We can have those and see how it it
+
+58
+00:05:31.230 --> 00:05:34.769
+dm24662@essex.ac.uk: if they've been good enough to be used. But yeah.
+
+59
+00:05:35.020 --> 00:05:41.800
+Philippe Laissue: And that that, I guess, would would be good, because ultimately a lot of these things end up being.
+
+60
+00:05:42.150 --> 00:05:44.709
+dm24662@essex.ac.uk: You know, computer versus.
+
+61
+00:05:44.810 --> 00:05:51.959
+Philippe Laissue: Versus man. Yeah. And if you can do that, and you show the high precision.
+
+62
+00:05:51.980 --> 00:05:54.769
+Philippe Laissue: And then also that you know
+
+63
+00:05:55.780 --> 00:06:01.000
+Philippe Laissue: when it's when it's computer versus human. It's then also
+
+64
+00:06:02.060 --> 00:06:12.941
+Philippe Laissue: the the accuracy, but then also the the large scale. And so I could give you a big stitched image where we have like 100. Sorry?
+
+65
+00:06:13.670 --> 00:06:19.520
+Philippe Laissue: you know, like a big region where you have like maybe even 10,000 of them.
+
+66
+00:06:20.260 --> 00:06:26.680
+Philippe Laissue: And and those 2 things will probably add quite a bit to it.
+
+67
+00:06:28.010 --> 00:06:30.210
+dm24662@essex.ac.uk: Yeah, agreed.
+
+68
+00:06:32.450 --> 00:06:36.150
+Michael Barros: Awesome good stuff. So that's that's the plan. So we
+
+69
+00:06:39.750 --> 00:06:45.600
+Michael Barros: You did get your extension right, David. So you still have a bit more time to to do that.
+
+70
+00:06:46.120 --> 00:06:47.070
+dm24662@essex.ac.uk: Yeah, yeah, yeah.
+
+71
+00:06:48.010 --> 00:06:49.103
+Michael Barros: It's great.
+
+72
+00:06:49.710 --> 00:06:51.680
+Michael Barros: When would you like to meet next.
+
+73
+00:06:52.750 --> 00:07:00.080
+dm24662@essex.ac.uk: I think, really, anytime that you guys are available. I can work around the time.
+
+74
+00:07:03.170 --> 00:07:05.090
+Philippe Laissue: Shall we do next week?
+
+75
+00:07:05.410 --> 00:07:10.710
+Philippe Laissue: 3 to 3 to 4. Thursday. Again.
+
+76
+00:07:11.390 --> 00:07:12.429
+dm24662@essex.ac.uk: That works for me.
+
+77
+00:07:12.820 --> 00:07:14.130
+Michael Barros: Works for me as well.
+
+78
+00:07:17.550 --> 00:07:21.290
+Philippe Laissue: That looks okay for me yet. So.
+
+79
+00:07:25.800 --> 00:07:26.780
+Michael Barros: Great.
+
+80
+00:07:27.220 --> 00:07:30.549
+dm24662@essex.ac.uk: Any other feedback from you guys, or if.
+
+81
+00:07:31.536 --> 00:07:39.250
+Michael Barros: I'm I'm still not sure about the precision. Recall f 1 score. I mean, they're typically used for AI
+
+82
+00:07:39.730 --> 00:07:44.860
+Michael Barros: quantification, but not necessarily image segmentation quantification.
+
+83
+00:07:45.090 --> 00:07:46.869
+Michael Barros: Yeah, because you know.
+
+84
+00:07:47.450 --> 00:08:02.270
+dm24662@essex.ac.uk: Yeah, for me. It was more of use is helping me to it's still it's I get what you're saying. It's kind of helped me to know whether the the approach to segmentation makes sense or not. So, using the metrics.
+
+85
+00:08:02.270 --> 00:08:02.930
+Michael Barros: Yeah, so.
+
+86
+00:08:02.930 --> 00:08:03.760
+dm24662@essex.ac.uk: Yeah, yeah.
+
+87
+00:08:04.640 --> 00:08:05.509
+Michael Barros: No, but I mean.
+
+88
+00:08:05.510 --> 00:08:12.570
+dm24662@essex.ac.uk: But ultimately it would be applied to the actual sort of use of the modeling.
+
+89
+00:08:13.290 --> 00:08:18.280
+Michael Barros: But we doesn't mean that we can't use them. What I'm trying to say is like, maybe we need to
+
+90
+00:08:18.510 --> 00:08:21.609
+Michael Barros: define them correctly to our context.
+
+91
+00:08:21.710 --> 00:08:26.869
+Michael Barros: so that the results make sense because it's more about classification of that and not
+
+92
+00:08:27.030 --> 00:08:34.929
+Michael Barros: segmentation of that, you see. But if you, if you can come up with a nice definition that we can agree on. I think then we can
+
+93
+00:08:34.960 --> 00:08:36.470
+Michael Barros: proceed with those.
+
+94
+00:08:37.070 --> 00:08:37.450
+dm24662@essex.ac.uk: Cool, so.
+
+95
+00:08:37.450 --> 00:08:42.909
+Michael Barros: But apart from that, it's like Philip, I think it's going the right direction. And yeah.
+
+96
+00:08:43.970 --> 00:08:48.749
+Philippe Laissue: Yeah, yeah, no think it looks it looks pretty neat. If if
+
+97
+00:08:49.070 --> 00:08:56.210
+Philippe Laissue: I think 1 1 of the issues that I that I can see with
+
+98
+00:08:56.220 --> 00:08:59.322
+Philippe Laissue: with it at the moment is just that
+
+99
+00:09:02.770 --> 00:09:05.000
+Philippe Laissue: if accounts
+
+100
+00:09:06.380 --> 00:09:15.089
+Philippe Laissue: those, and then you have. Some of them are quite quite chunky, and then some of them are small, we can see
+
+101
+00:09:15.350 --> 00:09:20.079
+Philippe Laissue: the it has identified the stomata.
+
+102
+00:09:20.340 --> 00:09:26.560
+Philippe Laissue: But how will you then count those correct? So I think
+
+103
+00:09:26.560 --> 00:09:28.399
+Philippe Laissue: that is the thing that that I.
+
+104
+00:09:28.400 --> 00:09:29.190
+dm24662@essex.ac.uk: As well. We need to.
+
+105
+00:09:29.190 --> 00:09:37.919
+Philippe Laissue: If they get too small and you're using the size exclusion, it will still miss those, even though it recognized something initially.
+
+106
+00:09:38.920 --> 00:09:42.099
+dm24662@essex.ac.uk: Yeah, no. I've thought about that. Actually.
+
+107
+00:09:42.110 --> 00:09:49.469
+dm24662@essex.ac.uk: And I'm thinking, it identify them. But each of them would still have a region like dimension
+
+108
+00:09:49.960 --> 00:09:53.579
+dm24662@essex.ac.uk: diameter, wise, and all that stuff. So we need to then agree
+
+109
+00:09:53.890 --> 00:10:02.660
+dm24662@essex.ac.uk: on what would constitute an actual store matter in terms of counting and what wouldn't.
+
+110
+00:10:05.310 --> 00:10:05.960
+Philippe Laissue: Yeah.
+
+111
+00:10:06.630 --> 00:10:08.930
+Michael Barros: That's right, fully agree.
+
+112
+00:10:10.720 --> 00:10:11.390
+Michael Barros: Okay.
+
+113
+00:10:11.390 --> 00:10:15.249
+dm24662@essex.ac.uk: Alright cheers both! Thank you. We'll see you next week.
+
+114
+00:10:15.600 --> 00:10:22.459
+Philippe Laissue: Okay, lovely thanks. Yeah. Looks really good. And yeah, thanks for for the good work. Cool.
+
+115
+00:10:22.850 --> 00:10:23.600
+Michael Barros: Cheers.
+
+116
+00:10:23.600 --> 00:10:25.440
+Michael Barros: I'll have to go to my next one. But.
+
+117
+00:10:25.440 --> 00:10:27.440
+Philippe Laissue: Bye-bye.
+
+118
+00:10:27.440 --> 00:10:28.713
+Philippe Laissue: Another song.
+
+119
+00:10:29.350 --> 00:10:29.710
+Philippe Laissue: Don't worry.
+
+120
+00:10:29.710 --> 00:10:30.410
+Philippe Laissue: See you next.
+
